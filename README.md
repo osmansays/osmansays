@@ -8,9 +8,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=7DD3FC&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Kubestronaut+%C2%B7+CNCF+Kubernetes;Currently+at+Recast;DevOps%2C+systems%2C+and+software">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=0369A1&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Kubestronaut+%C2%B7+CNCF+Kubernetes;Currently+at+Recast;DevOps%2C+systems%2C+and+software">
-    <img alt="Kubestronaut. Currently at Recast. DevOps, systems, and software." src="https://readme-typing-svg.demolab.com?font=Segoe+UI&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=0369A1&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Kubestronaut+%C2%B7+CNCF+Kubernetes;Currently+at+Recast;DevOps%2C+systems%2C+and+software" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=7DD3FC&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Kubestronaut+%C2%B7+CNCF+Kubernetes;Currently+at+Recast;DevOps%2C+systems%2C+and+software">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=0369A1&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Kubestronaut+%C2%B7+CNCF+Kubernetes;Currently+at+Recast;DevOps%2C+systems%2C+and+software">
+    <img alt="Kubestronaut. Currently at Recast. DevOps, systems, and software." src="https://readme-typing-svg.demolab.com?font=Segoe+UI&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=0369A1&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=Kubestronaut+%C2%B7+CNCF+Kubernetes;Currently+at+Recast;DevOps%2C+systems%2C+and+software" width="100%">
   </picture>
 </p>
 
@@ -99,14 +99,23 @@ Early-stage sign-language recognition and accessibility project for deaf and mut
 
 Selected projects from [LinkedIn](https://www.linkedin.com/in/osman-elamin):
 
-| Project | When | What it delivered |
-| --- | --- | --- |
-| **Saudia Airlines UON monitoring** | 2019–2022 | Real-time global view of onboard internet and GSM status, with Azure, Kubernetes, ASP.NET Core, Blazor, and CI/CD on Jenkins and GitLab. |
-| **Infrastructure solutions** | 2015–2017 | VMware vSphere, Sophos UTM, Skype for Business, a SharePoint portal, plus backup and antivirus servers. |
-| **Customer complaints automation** | 2010–2015 | SharePoint intake, a C# web part, and ProcessMaker workflows started over a REST API. |
-| **Correspondence management** | 2004–2008 | ASP.NET and C# paperwork system, including a DB2 migration completed with 15 minutes of downtime. |
-| **Employee attendance** | 2014–2019 | ASP.NET, C#, and SharePoint attendance system with biometric devices, QlikView reporting, and HR workflows. |
-| **Custom code generation** | 2005 | CodeSmith templates that generated CRUD pages and data access from database schemas. |
+**Saudia Airlines UON monitoring** · 2019–2022  
+Real-time global view of onboard internet and GSM status, with Azure, Kubernetes, ASP.NET Core, Blazor, and CI/CD on Jenkins and GitLab.
+
+**Infrastructure solutions** · 2015–2017  
+VMware vSphere, Sophos UTM, Skype for Business, a SharePoint portal, plus backup and antivirus servers.
+
+**Customer complaints automation** · 2010–2015  
+SharePoint intake, a C# web part, and ProcessMaker workflows started over a REST API.
+
+**Correspondence management** · 2004–2008  
+ASP.NET and C# paperwork system, including a DB2 migration completed with 15 minutes of downtime.
+
+**Employee attendance** · 2014–2019  
+ASP.NET, C#, and SharePoint attendance system with biometric devices, QlikView reporting, and HR workflows.
+
+**Custom code generation** · 2005  
+CodeSmith templates that generated CRUD pages and data access from database schemas.
 
 On GitHub, the public portfolio is [osmansays.github.io](https://osmansays.github.io). [argocd-katas](https://github.com/osmansays/argocd-katas) holds Argo CD practice exercises for setup, Helm, App of Apps, ApplicationSets, and Projects.
 
