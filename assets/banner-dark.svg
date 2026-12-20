@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Osman Elamin</title>
+  <desc id="desc">Kubestronaut at Recast, based in the Helsinki area, Finland.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111F"/>
+      <stop offset="55%" stop-color="#0E1C33"/>
+      <stop offset="100%" stop-color="#10283A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7DD3FC" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="140" fill="url(#fade)"/>
+
+  <g fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.4">
+    <path d="M860 78 H1040 V168 H930 V248 H1120"/>
+    <path d="M900 248 H860 V168"/>
+  </g>
+  <g fill="#2DD4BF">
+    <circle cx="860" cy="78" r="5">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="78" r="5"/>
+    <circle cx="1040" cy="168" r="5">
+      <animate attributeName="opacity" values="1;0.4;1" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="930" cy="168" r="5"/>
+    <circle cx="930" cy="248" r="5"/>
+    <circle cx="1120" cy="248" r="5">
+      <animate attributeName="r" values="4;6.5;4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="860" cy="168" r="4" fill="#38BDF8"/>
+  </g>
+
+  <circle cx="980" cy="150" r="78" fill="none" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.5">
+    <animate attributeName="r" values="70;86;70" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.22;0.06;0.22" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="72" y="78" width="72" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="148" fill="#F8FAFC" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="54" font-weight="700">Osman Elamin</text>
+  <text x="72" y="196" fill="#BAE6FD" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="500">Kubestronaut  ·  Recast</text>
+  <text x="72" y="238" fill="#94A3B8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="18">Helsinki area, Finland  ·  DevOps, systems, and software</text>
+</svg>
